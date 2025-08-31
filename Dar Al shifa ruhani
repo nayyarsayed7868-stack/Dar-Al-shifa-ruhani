@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dar al-Shifa al-Ruhani — Official</title>
+  <meta name="description" content="Dar al-Shifa al-Ruhani — Naat, Ruqya & Health Programs" />
+  <style>
+    :root{--accent:#0b5ed7;--bg:#f8fafc;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans",sans-serif;margin:0;background:var(--bg);color:#111}
+    .wrap{max-width:980px;margin:30px auto;padding:20px}
+    header{display:flex;gap:16px;align-items:center}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7ab3ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:#444}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-top:18px}
+    nav{display:flex;gap:10px;flex-wrap:wrap}
+    a.btn{display:inline-block;padding:8px 14px;border-radius:8px;text-decoration:none;background:var(--accent);color:#fff}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+    @media(min-width:720px){.grid{grid-template-columns:1fr 320px}}
+    .audio-list li{margin:8px 0}
+    footer{margin-top:22px;font-size:0.9rem;color:#666}
+    .hero-img{width:100%;height:160px;border-radius:10px;object-fit:cover;background:#e6f0ff}
+    .highlight{color:var(--accent);font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">DSR</div>
+      <div>
+        <h1>Dar al-Shifa al-Ruhani</h1>
+        <p class="lead">41-Day Challenge • Ruqya • Naat • Health & Spiritual Guidance</p>
+        <nav>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#program">41-Day Program</a>
+          <a class="btn" href="#audio">Audio</a>
+          <a class="btn" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="card" id="about">
+      <h2>About Dar al-Shifa al-Ruhani</h2>
+      <p>
+        Dar al-Shifa al-Ruhani ek roohani aur sehatmand lifestyle initiative hai jisme <span class="highlight">Ruhani Amal, Sunnati Ghiza</span> aur <span class="highlight">Daily Physical</span> routines shamil hain.
+      </p>
+      <p><strong>Mission:</strong> Insaan ka jism, nafs aur rooh teek karna taake sehatmand aur balanced zindagi ho.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card" id="program">
+        <h3>41-Day Challenge — Short Overview</h3>
+        <ol>
+          <li><strong>Days 1–14:</strong> Detox & discipline (water, no fried, daily walk)</li>
+          <li><strong>Days 15–28:</strong> Strengthen (bodyweight exercise 3x/week)</li>
+          <li><strong>Days 29–41:</strong> Consolidate (monitor, increase intensity)</li>
+        </ol>
+        <p style="margin-top:8px">Ruhani protocol: <em>Subah 7x Surah al-Sharh, Raat 41x Ya Qahhar</em> + daily adhkar (100x SubhanAllah / Alhamdulillah / Allahu Akbar split).</p>
+        <a class="btn" href="#contact">Join Now</a>
+      </div>
+
+      <aside class="card" id="audio">
+        <h3>Featured Audio</h3>
+        <p>Sample Naat / Ruqya clips (upload your MP3s to the server later).</p>
+        <ul class="audio-list">
+          <li>
+            <strong>Naat — Example</strong><br/>
+            <audio controls src="sample-naat.mp3">Your browser does not support audio</audio>
+          </li>
+          <li>
+            <strong>Ruqya — Example</strong><br/>
+            <audio controls src="sample-ruqya.mp3"></audio>
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="card" id="contact">
+      <h3>Contact & Donate</h3>
+      <p>Email: <a href="mailto:info@daralshifa.example">info@daralshifa.example</a></p>
+      <p>Phone/WhatsApp: +91 8466951991</p>
+      <p>Donate: <a href="#" class="btn">Donate</a></p>
+    </div>
+
+    <footer>
+      © Dar al-Shifa al-Ruhani — All rights reserved. Use this site for informational purposes only.
+    </footer>
+  </div>
+</body>
+</html>
